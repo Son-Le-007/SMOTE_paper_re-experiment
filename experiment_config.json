@@ -1,0 +1,24 @@
+{
+  "dataset": {
+    "name": "Mammography",
+    "source": "OpenML",
+    "openml_id": 310,
+    "target": "class",
+    "minority_class": 1
+  },
+  "classifier": {
+    "name": "weka_j48"
+  },
+  "smote": {
+    "k": 5,
+    "percentages": [100, 200, 300, 400, 500]
+  },
+  "undersampling_percentages": [
+    5, 10, 15, 25, 50, 75, 100, 125, 150, 175,
+    200, 300, 400, 500, 600, 700, 800, 1000, 2000
+  ],
+  "cross_validation": {
+    "n_splits": 10
+  },
+  "random_seed": 42
+}
